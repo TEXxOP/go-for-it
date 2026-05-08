@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Goldman × CRED Placement Roadmap</title>
+<link href="https://fonts.googleapis.com/css2?family=Crimson+Pro:ital,wght@0,300;0,400;1,300&family=Inter:wght@300;400;500;600&family=Caveat:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- Animated background -->
+<div class="bg-layer">
+  <div class="stars" id="stars"></div>
+  <div class="clouds">
+    <div class="cloud c1"></div>
+    <div class="cloud c2"></div>
+    <div class="cloud c3"></div>
+  </div>
+  <div class="silhouette"></div>
+  <div class="fireflies" id="fireflies"></div>
+</div>
+
+<!-- Header -->
+<header class="hero">
+  <div class="hero-badge">78 Days · Goldman Sachs & CRED</div>
+  <h1 class="hero-title">Your Path to the Offer</h1>
+  <p class="hero-sub">One problem at a time. One day at a time.</p>
+  <div class="progress-ring-wrap">
+    <svg class="progress-ring" width="140" height="140">
+      <circle class="ring-bg" cx="70" cy="70" r="56"/>
+      <circle class="ring-fill" id="globalRing" cx="70" cy="70" r="56"/>
+    </svg>
+    <div class="ring-label">
+      <span id="globalPct">0%</span>
+      <small>complete</small>
+    </div>
+  </div>
+  <div class="stats-row">
+    <div class="stat"><span id="doneCount">0</span><small>done</small></div>
+    <div class="stat"><span id="totalCount">0</span><small>total tasks</small></div>
+    <div class="stat"><span id="daysLeft">78</span><small>days left</small></div>
+  </div>
+</header>
+
+<!-- Daily Schedule -->
+<section class="section-wrap">
+  <h2 class="section-title">⏰ Daily Rhythm</h2>
+  <div class="schedule-grid">
+    <div class="sched-card"><span class="sched-time">8 – 11 AM</span><span class="sched-label">DSA New Topic</span><span class="sched-tag peak">peak hours</span></div>
+    <div class="sched-card"><span class="sched-time">11:30 – 1 PM</span><span class="sched-label">DSA Practice</span><span class="sched-tag green">2–3 problems</span></div>
+    <div class="sched-card"><span class="sched-time">2 – 4 PM</span><span class="sched-label">Core Subjects</span><span class="sched-tag purple">OS/DBMS/CN/OOP</span></div>
+    <div class="sched-card"><span class="sched-time">4:30 – 6 PM</span><span class="sched-label">Project / Extra DSA</span><span class="sched-tag yellow">4x/week</span></div>
+    <div class="sched-card"><span class="sched-time">7 – 9 PM</span><span class="sched-label">Revision & Mixed</span><span class="sched-tag pink">re-solve</span></div>
+    <div class="sched-card"><span class="sched-time">10 – 10:45 PM</span><span class="sched-label">Aptitude & Puzzles</span><span class="sched-tag orange">Goldman prep</span></div>
+  </div>
+</section>
+
+<!-- Phases -->
+<section class="section-wrap" id="phases-section"></section>
+
+<footer class="footer">
+  <p>✦ No zero days. Re-solve > New solve. Sleep is non-negotiable. ✦</p>
+  <p class="footer-quote">"The plan is solid. Execution is the only variable."</p>
+</footer>
+
+<script src="data.js"></script>
+<script src="app.js"></script>
+</body>
+</html>
